@@ -1,0 +1,58 @@
+{
+  "page": "#F2F5EE",
+  "surface": "#FBFCF9",
+  "surfaceAlt": "#E8EFE2",
+  "border": "#C5D5BC",
+  "divider": "#D8E4D0",
+  "text": "#1B241C",
+  "textMuted": "#576759",
+  "textDim": "#7D8C7F",
+  "accent": "#4D8F24",
+  "accentAlt": "#7A462C",
+  "accentPink": "#C9362B",
+  "onAccent": "#FFFFFF",
+  "ok": "#2E7D47",
+  "warn": "#B06417",
+  "err": "#C63329",
+  "info": "#2B7A78",
+  "seat": {
+    "optimizer": "#4D8F24",
+    "answererA": "#2B7A78",
+    "answererB": "#7A462C",
+    "judge": "#C9362B"
+  },
+  "shape": {
+    "radiusCard": 12,
+    "radiusButton": 9,
+    "stroke": 1
+  },
+  "space": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 20
+  },
+  "typography": {
+    "titleSize": 17,
+    "bodySize": 15,
+    "metaSize": 12,
+    "monoSize": 13,
+    "lineSpacing": 4
+  },
+  "style": {
+    "mode": "flat",
+    "rainbowSelected": false,
+    "scanlineAlpha": 0,
+    "ambientGlow": false,
+    "ambientGlowAlpha": 0,
+    "statusBarLight": true
+  },
+  "motion": {
+    "pageTransition": "fade",
+    "durationMs": 180,
+    "splash": "fade",
+    "splashDurationMs": 220,
+    "enable": true
+  }
+}

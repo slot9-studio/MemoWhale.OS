@@ -33,3 +33,9 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# 备忘鲸：不公开的第三方资源与本地编译产物（2026-12-10）
+tools/out_*/
+tools/_out*/
+app/build/
+*.original

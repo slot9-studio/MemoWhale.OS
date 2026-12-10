@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:label="备忘鲸"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:allowBackup="true"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".DetailActivity" android:exported="false" />
+        <activity android:name=".AskActivity" android:exported="false" />
+        <activity android:name=".PresetActivity" android:exported="false" />
+        <activity android:name=".PresetDetailActivity" android:exported="false" />
+        <activity android:name=".CircleActivity" android:exported="false" />
+        <activity android:name=".CircleDetailActivity" android:exported="false" />
+        <activity android:name=".MineActivity" android:exported="false" />
+        <activity android:name=".ToolboxActivity" android:exported="false" />
+        <activity android:name=".PaintActivity" android:exported="false" />
+        <activity android:name=".PaintGalleryActivity" android:exported="false" />
+        <activity android:name=".PerlerBeadActivity" android:exported="false" />
+        <activity android:name=".MartianTextActivity" android:exported="false" />
+        <activity android:name=".VaultActivity" android:exported="false" />
+        <activity android:name=".CryptoLabActivity" android:exported="false" />
+        <activity android:name=".ContactDevActivity" android:exported="false"
+                  android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".DevCatAlbumActivity" android:exported="false" />
+        <activity android:name=".AbyssWalkActivity" android:exported="false" />
+        <activity android:name=".TrashActivity" android:exported="false" />
+        <activity android:name=".AboutActivity" android:exported="false" />
+        <activity android:name=".CustomizeGuideActivity" android:exported="false" />
+        <activity android:name=".BackupActivity" android:exported="false" />
+        <activity android:name=".SearchActivity" android:exported="false" />
+        <activity android:name=".ExportActivity" android:exported="false" />
+        <activity android:name=".BillActivity" android:exported="false" />
+        <activity android:name=".WalletActivity" android:exported="false" />
+        <activity android:name=".HealthActivity" android:exported="false" />
+        <activity android:name=".ReminderActivity" android:exported="false" />
+        <activity android:name=".ShooterActivity" android:exported="false" />
+        <activity android:name=".DeciderActivity" android:exported="false" />
+        <activity android:name=".MaimaiActivity" android:exported="false" />
+
+        <receiver android:name=".ReminderReceiver" android:exported="false" />
+        <receiver android:name=".BootReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <activity android:name=".LoginActivity" android:exported="false"
+                  android:configChanges="orientation|screenSize|keyboardHidden" />
+            <activity android:name=".TutorialActivity" android:exported="false" />
+            <activity android:name=".ImageViewActivity" android:exported="false" />
+    </application>
+</manifest>
